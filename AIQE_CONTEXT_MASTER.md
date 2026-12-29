@@ -21,7 +21,7 @@ Cada proyecto debe permitir explicar qué problema resuelve, cómo está diseña
 ## 3. Principios de trabajo
 
 1. Sesiones de **20–30 minutos por día**, orientativamente de lunes a viernes.
-2. Distribución semanal: 2–3 sesiones AIQE y el resto fundamentos SDET. Pendiente de definir si se suspende o se ajusta con el orden estricto de etapas (D-001).
+2. Los temas se adaptan a la etapa activa, sin una cuota semanal fija de sesiones AIQE (D-002).
 3. Ir poco a poco; una tarea grande se divide en entregas pequeñas.
 4. Dan razona primero; no entregar la solución completa de inmediato.
 5. Ofrecer pistas graduales y revisar su código.
@@ -59,6 +59,8 @@ Dan decide prioridades y aprueba cambios importantes. Ninguna asistente cambia u
 ## 6. Roadmap inicial
 
 Las etapas se recorren en orden estricto, de la 0 a la 6 (D-001, aprobada por Dan el 2026-12-29).
+
+Cada etapa debe tener criterios de salida claros para saber cuándo continuar (D-002). Los criterios detallados están pendientes de aprobación.
 
 ### Etapa 0 — Preparación
 Node.js, npm, TypeScript, `package.json`, `tsconfig.json`, módulos, tipos, errores, Vitest, Git y documentación.
@@ -139,7 +141,8 @@ Estado al 2026-12-29 (consultar `progress/SESSIONS.md` para el avance más recie
 - Sesiones: 20–30 minutos por día.
 - Cadencia orientativa: lunes a viernes.
 - Orden: etapas en orden estricto, de la 0 a la 6 (D-001).
-- Distribución de 2–3 sesiones AIQE y resto fundamentos SDET: pendiente de definir si se suspende o se ajusta.
+- Sin cuota semanal fija de sesiones AIQE; los temas siguen la etapa activa (D-002).
+- Criterios de salida detallados por etapa: pendientes de aprobación.
 - Proyectos: repositorios independientes.
 - Repositorio de coordinación: `aiqe-learning-hub`, creado como privado.
 - Etapa actual: 0 — Preparación, en progreso.

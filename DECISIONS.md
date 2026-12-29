@@ -14,5 +14,23 @@
   - El primer paso es la Etapa 0 (Preparación), empezando por revisar `node -v` y `npm -v`.
   - Los temas de la rotación se trabajan dentro de la etapa a la que pertenecen.
   - La elección de la versión del SDK MCP y el inicio de `order-mcp-server` se mueven a la Etapa 4.
-  - La distribución semanal de 2–3 sesiones AIQE y el resto de fundamentos SDET no se cumple de forma natural con etapas en orden estricto. Queda pendiente definir si se suspende o se ajusta.
+  - La distribución semanal de 2–3 sesiones AIQE y el resto de fundamentos SDET no se cumple de forma natural con etapas en orden estricto. Resuelto en D-002.
+- **Aprobación:** Aprobada por Dan el 2026-12-29.
+
+## D-002: El enfoque de cada sesión lo define la etapa activa
+
+- **Fecha:** 2026-12-29
+- **Decisión:**
+  - Se mantienen las sesiones de 20–30 minutos.
+  - Se siguen las etapas en orden estricto.
+  - Los temas se adaptan a la etapa activa.
+  - Se elimina la cuota semanal fija de 2–3 sesiones AIQE.
+  - Los avances y las decisiones se registran en el repositorio.
+  - Cada etapa necesita criterios de salida claros para saber cuándo continuar.
+- **Contexto:** D-001 estableció el orden estricto de etapas, que no encajaba con la distribución semanal fija. Propuesta de Ecleia, respaldada por Tessia.
+- **Alternativas consideradas:** Mantener la cuota semanal o ajustarla.
+- **Motivo:** Evitar una cuota artificial y avanzar con dirección, con criterios claros para pasar de etapa.
+- **Impacto:**
+  - Durante las etapas 0 y 1 no se exigen sesiones AIQE.
+  - Los criterios de salida detallados se propondrán aparte y requieren aprobación de Dan.
 - **Aprobación:** Aprobada por Dan el 2026-12-29.
