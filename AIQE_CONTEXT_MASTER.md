@@ -1,7 +1,7 @@
 # AIQE Learning Hub — Contexto maestro
 
 Repositorio de coordinación: [`aiqe-learning-hub`](https://github.com/dan935/aiqe-learning-hub).
-Estado: repositorio privado creado el 2026-12-29. Las decisiones están en `DECISIONS.md` y el avance más reciente en `progress/SESSIONS.md`.
+Estado: repositorio creado el 2026-12-29 y hecho público ese mismo día. Las decisiones están en `DECISIONS.md` y el avance más reciente en `progress/SESSIONS.md`.
 
 ## 1. Propósito
 
@@ -144,7 +144,7 @@ Estado al 2026-12-29 (consultar `progress/SESSIONS.md` para el avance más recie
 - Sin cuota semanal fija de sesiones AIQE; los temas siguen la etapa activa (D-002).
 - Criterios de salida detallados por etapa: pendientes de aprobación.
 - Proyectos: repositorios independientes.
-- Repositorio de coordinación: `aiqe-learning-hub`, creado como privado.
+- Repositorio de coordinación: `aiqe-learning-hub`, público.
 - Etapa actual: 0 — Preparación, en progreso.
 - Sesión 001 (diagnóstico del entorno) completada: Node.js `v26.14.0`, npm `11.21.3` y Git `2.47.1.windows.1` disponibles.
 - Aún no se ha inicializado ningún proyecto de práctica.
