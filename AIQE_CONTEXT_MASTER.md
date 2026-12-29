@@ -1,7 +1,7 @@
 # AIQE Learning Hub — Contexto maestro
 
-Repositorio de coordinación previsto: `aiqe-learning-hub`.
-Estado: diseño inicial; el repositorio todavía no se ha creado ni publicado.
+Repositorio de coordinación: [`aiqe-learning-hub`](https://github.com/dan935/aiqe-learning-hub).
+Estado: repositorio privado creado el 2026-12-29. Las decisiones están en `DECISIONS.md` y el avance más reciente en `progress/SESSIONS.md`.
 
 ## 1. Propósito
 
@@ -21,7 +21,7 @@ Cada proyecto debe permitir explicar qué problema resuelve, cómo está diseña
 ## 3. Principios de trabajo
 
 1. Sesiones de **20–30 minutos por día**, orientativamente de lunes a viernes.
-2. Distribución semanal: 2–3 sesiones AIQE y el resto fundamentos SDET.
+2. Distribución semanal: 2–3 sesiones AIQE y el resto fundamentos SDET. Pendiente de definir si se suspende o se ajusta con el orden estricto de etapas (D-001).
 3. Ir poco a poco; una tarea grande se divide en entregas pequeñas.
 4. Dan razona primero; no entregar la solución completa de inmediato.
 5. Ofrecer pistas graduales y revisar su código.
@@ -58,6 +58,8 @@ Dan decide prioridades y aprueba cambios importantes. Ninguna asistente cambia u
 
 ## 6. Roadmap inicial
 
+Las etapas se recorren en orden estricto, de la 0 a la 6 (D-001, aprobada por Dan el 2026-12-29).
+
 ### Etapa 0 — Preparación
 Node.js, npm, TypeScript, `package.json`, `tsconfig.json`, módulos, tipos, errores, Vitest, Git y documentación.
 **Salida:** Dan puede crear, ejecutar y probar un proyecto pequeño y explicar su estructura.
@@ -83,7 +85,7 @@ Node.js, npm, TypeScript, `package.json`, `tsconfig.json`, módulos, tipos, erro
 **Salida:** validador inicial con limitaciones documentadas.
 
 ### Etapa 4 — MCP y tool calling
-Primer proyecto previsto: `order-mcp-server`, en repositorio independiente.
+Proyecto previsto para esta etapa: `order-mcp-server`, en repositorio independiente.
 - Servidor MCP en TypeScript/Node.js.
 - Tools de ejemplo `get_order` y `cancel_order`.
 - Servicio de pedidos simulado.
@@ -99,22 +101,22 @@ Prompt injection, entradas no confiables, autorización, límites de herramienta
 ### Etapa 6 — Portafolio
 Cada repositorio debe tener README, problema/alcance, arquitectura, requisitos, ejecución, scripts de pruebas, resultados, decisiones, limitaciones y CI cuando aplique.
 
-## 7. Rotación inicial de diez temas
+## 7. Banco de diez temas
 
-Los ejercicios originales de Tessia fueron escritos en Python/pytest. Los temas se conservan, pero deben adaptarse a TypeScript/Node.js/Vitest antes de ejecutarlos. No copiar el código Python como implementación final. Diez temas no significan diez días obligatorios.
+Los ejercicios originales de Tessia fueron escritos en Python/pytest. Los temas se conservan, pero deben adaptarse a TypeScript/Node.js/Vitest antes de ejecutarlos. No copiar el código Python como implementación final. Diez temas no significan diez días obligatorios. Conforme a D-001, cada tema se trabaja dentro de su etapa y ya no se sigue la rotación semanal original.
 
-| Semana | Día | Enfoque | Tema |
-|---|---|---|---|
-| 1 | Lunes | AIQE | Contrato JSON estricto para salidas de LLM |
-| 1 | Martes | SDET | Retry con backoff exponencial |
-| 1 | Miércoles | AIQE | Golden dataset y umbral de calidad |
-| 1 | Jueves | SDET | Diff recursivo de JSON |
-| 1 | Viernes | AIQE | Regresión entre prompts v1 y v2 |
-| 2 | Lunes | AIQE | Grounding numérico en RAG |
-| 2 | Martes | SDET | Rate limiter con ventana deslizante |
-| 2 | Miércoles | AIQE | Tool-calling y guardrails |
-| 2 | Jueves | SDET | Fábrica de datos y fixtures |
-| 2 | Viernes | AIQE | Contratos y seguridad MCP |
+| Etapa | Enfoque | Tema |
+|---|---|---|
+| 1 | SDET | Retry con backoff exponencial |
+| 1 | SDET | Diff recursivo de JSON |
+| 1 | SDET | Rate limiter con ventana deslizante |
+| 1 | SDET | Fábrica de datos y fixtures |
+| 2 | AIQE | Contrato JSON estricto para salidas de LLM |
+| 2 | AIQE | Golden dataset y umbral de calidad |
+| 2 | AIQE | Regresión entre prompts v1 y v2 |
+| 3 | AIQE | Grounding numérico en RAG |
+| 4 | AIQE | Tool-calling y guardrails |
+| 4 | AIQE | Contratos y seguridad MCP |
 
 ## 8. Proyectos independientes del portafolio
 
@@ -128,29 +130,29 @@ Proyectos candidatos:
 
 No crear repositorios, publicar código ni cambiar configuraciones de GitHub sin solicitud explícita de Dan.
 
-## 9. Estado inicial y siguiente paso
+## 9. Estado y siguiente paso
 
-Estado actual:
+Estado al 2026-12-29 (consultar `progress/SESSIONS.md` para el avance más reciente):
 - Objetivo SDET → AIQE acordado.
 - Stack principal: TypeScript/Node.js.
 - Python: complementario.
 - Sesiones: 20–30 minutos por día.
 - Cadencia orientativa: lunes a viernes.
-- Distribución: 2–3 sesiones AIQE y resto fundamentos SDET.
+- Orden: etapas en orden estricto, de la 0 a la 6 (D-001).
+- Distribución de 2–3 sesiones AIQE y resto fundamentos SDET: pendiente de definir si se suspende o se ajusta.
 - Proyectos: repositorios independientes.
-- Repositorio de coordinación elegido: `aiqe-learning-hub`.
-- Primer proyecto técnico: `order-mcp-server`.
-- Se decidió construir el servidor MCP desde cero.
-- Aún no se ha confirmado la versión instalada de Node.js/npm ni completado el setup.
+- Repositorio de coordinación: `aiqe-learning-hub`, creado como privado.
+- Etapa actual: 0 — Preparación, en progreso.
+- Sesión 001 (diagnóstico del entorno) completada: Node.js `v26.14.0`, npm `11.21.3` y Git `2.47.1.windows.1` disponibles.
+- Aún no se ha inicializado ningún proyecto de práctica.
+- `order-mcp-server` queda planificado para la Etapa 4. Se decidió construir el servidor MCP desde cero; la versión del SDK MCP se elegirá y documentará en esa etapa.
 
 Próximo paso:
-1. Ejecutar `node -v` y `npm -v`.
-2. Revisar compatibilidad.
-3. Elegir y documentar la versión del SDK MCP.
-4. Inicializar el proyecto.
-5. Crear la primera herramienta incrementalmente.
+1. Preparar TypeScript de forma local, como dependencia de desarrollo, dentro de un proyecto de práctica.
+2. Revisar `package.json`, `tsconfig.json` y los scripts de compilación.
+3. Continuar con el resto de la Etapa 0 hasta cumplir su criterio de salida.
 
-La primera sesión no debe intentar implementar todo el servidor.
+No adelantar la implementación de MCP.
 
 ## 10. Registro de sesiones
 
