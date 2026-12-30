@@ -34,3 +34,29 @@
   - Durante las etapas 0 y 1 no se exigen sesiones AIQE.
   - Los criterios de salida detallados se propondrán aparte y requieren aprobación de Dan.
 - **Aprobación:** Aprobada por Dan el 2026-12-29.
+
+## D-003: División de responsabilidades para registrar el progreso
+
+- **Fecha:** 2026-12-30
+- **Decisión:**
+  - Ecleia registra ejercicios, resultados, errores, conceptos aprendidos y observaciones técnicas en un reporte técnico de cada sesión.
+  - Tessia consolida ese reporte en `progress/SESSIONS.md`, evalúa hitos y mantiene el estado de la etapa.
+  - Fhrix investiga o experimenta cuando se necesite validar herramientas, estándares o tecnologías.
+  - Dan revisa y aprueba los cambios y decisiones.
+- **Contexto:** Propuesta de Ecleia tras la Sesión 002, para respetar los roles del equipo.
+- **Alternativas consideradas:** Que cada integrante documentara el progreso por su cuenta.
+- **Motivo:** Evitar que cada una documente el progreso de forma diferente y mantener una sola fuente de verdad.
+- **Impacto:** Cada sesión produce un reporte técnico de Ecleia que Tessia contrasta con el contexto maestro y los criterios de salida antes de actualizar la documentación.
+- **Aprobación:** Aprobada por Dan el 2026-12-30.
+
+## D-004: Criterios de salida por etapa
+
+- **Fecha:** 2026-12-30
+- **Decisión:** Adoptar los criterios de salida de `EXIT_CRITERIA.md` para las etapas 0 a 6.
+- **Contexto:** D-002 estableció que cada etapa necesita criterios de salida claros. Tessia los propuso el 2026-12-29.
+- **Alternativas consideradas:** Dividir la Etapa 4 en dos hitos (servidor MCP por un lado, cliente y agente por otro). Se mantuvo como una sola etapa.
+- **Motivo:** Saber con evidencia verificable cuándo está lista cada etapa.
+- **Impacto:**
+  - Una etapa se cierra solo cuando Dan cumple sus criterios y lo confirma.
+  - La Etapa 0 sigue en progreso.
+- **Aprobación:** Aprobada por Dan el 2026-12-30.

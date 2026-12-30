@@ -85,9 +85,9 @@ Instalar TypeScript de forma local, configurar la compilación y entender cómo 
 
 ### Avance frente a la Etapa 0
 
-Comparación con la propuesta de criterios de salida, todavía pendiente de aprobación de Dan:
+Comparación con los criterios de salida de `EXIT_CRITERIA.md` (aprobados el 2026-12-30, D-004):
 
-| Criterio propuesto | Estado |
+| Criterio | Estado |
 |---|---|
 | Proyecto pequeño con TypeScript instalado localmente | En progreso |
 | Explicar `package.json`, `package-lock.json`, `tsconfig.json` y `node_modules` | Parcial: `tsconfig.json` trabajado |

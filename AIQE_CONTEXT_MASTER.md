@@ -53,6 +53,14 @@ Mantiene roadmap, etapas, hitos y entregables; cuida que la carga sea sostenible
 ### Fhrix — Research & Experimentation
 Investiga estándares, herramientas y alternativas; propone experimentos verificables y distingue hechos comprobados de hipótesis.
 
+### Responsabilidades de registro (D-003)
+| Integrante | Responsabilidad |
+|---|---|
+| Ecleia | Registrar ejercicios, resultados, errores, conceptos aprendidos y observaciones técnicas en un reporte técnico de cada sesión. |
+| Tessia | Consolidar ese reporte en `progress/SESSIONS.md`, evaluar hitos y mantener el estado de la etapa. |
+| Fhrix | Investigar o experimentar cuando se necesite validar herramientas, estándares o tecnologías. |
+| Dan | Revisar y aprobar los cambios y decisiones. |
+
 ### Coordinación
 Dan decide prioridades y aprueba cambios importantes. Ninguna asistente cambia unilateralmente stack, alcance o prioridades. Las decisiones relevantes se registran en `DECISIONS.md`.
 
@@ -60,7 +68,7 @@ Dan decide prioridades y aprueba cambios importantes. Ninguna asistente cambia u
 
 Las etapas se recorren en orden estricto, de la 0 a la 6 (D-001, aprobada por Dan el 2026-12-29).
 
-Cada etapa debe tener criterios de salida claros para saber cuándo continuar (D-002). Los criterios detallados están pendientes de aprobación.
+Cada etapa debe tener criterios de salida claros para saber cuándo continuar (D-002). Los criterios detallados están en `EXIT_CRITERIA.md` (D-004).
 
 ### Etapa 0 — Preparación
 Node.js, npm, TypeScript, `package.json`, `tsconfig.json`, módulos, tipos, errores, Vitest, Git y documentación.
@@ -142,7 +150,8 @@ Estado al 2026-12-29 (consultar `progress/SESSIONS.md` para el avance más recie
 - Cadencia orientativa: lunes a viernes.
 - Orden: etapas en orden estricto, de la 0 a la 6 (D-001).
 - Sin cuota semanal fija de sesiones AIQE; los temas siguen la etapa activa (D-002).
-- Criterios de salida detallados por etapa: pendientes de aprobación.
+- Criterios de salida detallados por etapa: aprobados en `EXIT_CRITERIA.md` (D-004).
+- Registro de sesiones: Ecleia hace el reporte técnico y Tessia lo consolida (D-003).
 - Proyectos: repositorios independientes.
 - Repositorio de coordinación: `aiqe-learning-hub`, público.
 - Etapa actual: 0 — Preparación, en progreso.
