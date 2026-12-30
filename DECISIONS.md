@@ -60,3 +60,17 @@
   - Una etapa se cierra solo cuando Dan cumple sus criterios y lo confirma.
   - La Etapa 0 sigue en progreso.
 - **Aprobación:** Aprobada por Dan el 2026-12-30.
+
+## D-005: Los proyectos del portafolio viven en `Proyectos/` dentro del Learning Hub
+
+- **Fecha:** 2026-12-30
+- **Decisión:** Los proyectos del portafolio se desarrollan dentro de la carpeta `Proyectos/` del repositorio `aiqe-learning-hub`, cada uno en su propia carpeta e independiente de los demás.
+- **Contexto:** Dan lo había acordado antes con Ecleia, pero ese acuerdo no llegó a registrarse. El contexto maestro todavía indicaba un repositorio GitHub independiente por proyecto y que no se usaría un monorepo. Ecleia detectó la contradicción en su auditoría del 2026-12-30; ese acuerdo previo no tenía número asignado en `DECISIONS.md`, así que se registra como D-005 y se conserva la numeración existente.
+- **Alternativas consideradas:** Un repositorio GitHub independiente por proyecto, como indicaba el contexto maestro.
+- **Motivo:** Decisión de Dan.
+- **Impacto:**
+  - Se reemplaza la indicación anterior de un repositorio independiente por proyecto.
+  - `order-mcp-server` se desarrollará en `Proyectos/order-mcp-server/` durante la Etapa 4.
+  - Cada proyecto mantiene su propio `package.json`, README, pruebas y documentación.
+  - Se actualizaron `AIQE_CONTEXT_MASTER.md` y `EXIT_CRITERIA.md`.
+- **Aprobación:** Confirmada por Dan el 2026-12-30.

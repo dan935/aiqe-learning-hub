@@ -1,6 +1,6 @@
 # AIQE Learning Hub — Contexto maestro
 
-Repositorio de coordinación: [`aiqe-learning-hub`](https://github.com/dan935/aiqe-learning-hub).
+Repositorio del Learning Hub: [`aiqe-learning-hub`](https://github.com/dan935/aiqe-learning-hub).
 Estado: repositorio creado el 2026-12-29 y hecho público ese mismo día. Las decisiones están en `DECISIONS.md` y el avance más reciente en `progress/SESSIONS.md`.
 
 ## 1. Propósito
@@ -95,7 +95,7 @@ Node.js, npm, TypeScript, `package.json`, `tsconfig.json`, módulos, tipos, erro
 **Salida:** validador inicial con limitaciones documentadas.
 
 ### Etapa 4 — MCP y tool calling
-Proyecto previsto para esta etapa: `order-mcp-server`, en repositorio independiente.
+Proyecto previsto para esta etapa: `order-mcp-server`, en `Proyectos/order-mcp-server/` (D-005).
 - Servidor MCP en TypeScript/Node.js.
 - Tools de ejemplo `get_order` y `cancel_order`.
 - Servicio de pedidos simulado.
@@ -103,13 +103,13 @@ Proyecto previsto para esta etapa: `order-mcp-server`, en repositorio independie
 - Tests unitarios, de contrato e integración.
 - Verificar que acciones destructivas requieren confirmación según las reglas de la aplicación.
 Después: cliente MCP y agente consumidor; evaluar selección de herramientas, argumentos, secuencia, errores y efectos secundarios.
-**Salida:** repositorio demostrable, instrucciones de ejecución, contratos y pruebas.
+**Salida:** proyecto demostrable, instrucciones de ejecución, contratos y pruebas.
 
 ### Etapa 5 — Seguridad, confiabilidad y observabilidad
 Prompt injection, entradas no confiables, autorización, límites de herramientas, secretos, trazas, fallos parciales, timeouts, resiliencia, regresiones y CI.
 
 ### Etapa 6 — Portafolio
-Cada repositorio debe tener README, problema/alcance, arquitectura, requisitos, ejecución, scripts de pruebas, resultados, decisiones, limitaciones y CI cuando aplique.
+Cada proyecto dentro de `Proyectos/` debe tener README, problema/alcance, arquitectura, requisitos, ejecución, scripts de pruebas, resultados, decisiones, limitaciones y CI cuando aplique.
 
 ## 7. Banco de diez temas
 
@@ -128,17 +128,17 @@ Los ejercicios originales de Tessia fueron escritos en Python/pytest. Los temas 
 | 4 | AIQE | Tool-calling y guardrails |
 | 4 | AIQE | Contratos y seguridad MCP |
 
-## 8. Proyectos independientes del portafolio
+## 8. Proyectos del portafolio
 
-No se usará un monorepo para el código. Cada proyecto demostrable tendrá su propio repositorio GitHub. `aiqe-learning-hub` será el centro de documentación y coordinación, no el contenedor del código de todos los proyectos.
+Los proyectos viven dentro de la carpeta `Proyectos/` del Learning Hub (D-005). Cada uno es independiente: tiene su propia carpeta, su propio `package.json`, README, pruebas y documentación, y no depende del código de los demás proyectos. `aiqe-learning-hub` es a la vez el centro de documentación y coordinación y el lugar donde vive el código de los proyectos.
 
-Proyectos candidatos:
+Proyectos candidatos (cada uno en `Proyectos/<nombre>/`):
 1. `order-mcp-server` — servidor MCP y pruebas de contrato/seguridad.
 2. `llm-evaluation-framework` — contratos, golden datasets, métricas y regresiones.
 3. `agent-testing-lab` — tool calling, trazas y guardrails.
 4. `rag-grounding-validator` — fidelidad y grounding.
 
-No crear repositorios, publicar código ni cambiar configuraciones de GitHub sin solicitud explícita de Dan.
+No crear repositorios ni carpetas de proyecto, publicar código ni cambiar configuraciones de GitHub sin solicitud explícita de Dan.
 
 ## 9. Estado y siguiente paso
 
@@ -152,8 +152,8 @@ Estado al 2026-12-29 (consultar `progress/SESSIONS.md` para el avance más recie
 - Sin cuota semanal fija de sesiones AIQE; los temas siguen la etapa activa (D-002).
 - Criterios de salida detallados por etapa: aprobados en `EXIT_CRITERIA.md` (D-004).
 - Registro de sesiones: Ecleia hace el reporte técnico y Tessia lo consolida (D-003).
-- Proyectos: repositorios independientes.
-- Repositorio de coordinación: `aiqe-learning-hub`, público.
+- Proyectos: independientes, dentro de `Proyectos/` en el Learning Hub (D-005).
+- Repositorio del Learning Hub: `aiqe-learning-hub`, público.
 - Etapa actual: 0 — Preparación, en progreso.
 - Sesión 001 (diagnóstico del entorno) completada: Node.js `v26.14.0`, npm `11.21.3` y Git `2.47.1.windows.1` disponibles.
 - Aún no se ha inicializado ningún proyecto de práctica.

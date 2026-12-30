@@ -45,7 +45,7 @@ Tessia evalúa los hitos con estos criterios; cualquier cambio requiere aprobaci
 
 ## Etapa 4 — MCP y tool calling
 
-- [ ] Tener `order-mcp-server` en su propio repositorio, con `get_order`, `cancel_order` y un servicio de pedidos simulado.
+- [ ] Tener `order-mcp-server` en `Proyectos/order-mcp-server/`, con `get_order`, `cancel_order` y un servicio de pedidos simulado.
 - [ ] Documentar la versión del SDK MCP elegida.
 - [ ] Validar inputs y exigir confirmación para acciones destructivas según las reglas de la aplicación.
 - [ ] Incluir pruebas unitarias, de contrato y de integración.
@@ -63,8 +63,8 @@ Tessia evalúa los hitos con estos criterios; cualquier cambio requiere aprobaci
 
 ## Etapa 6 — Portafolio
 
-- [ ] Cada repositorio publicado incluye problema y alcance, arquitectura, requisitos, ejecución, scripts de pruebas, resultados, decisiones, limitaciones y CI cuando aplique.
-- [ ] Verificar que cada proyecto se ejecuta desde un clon limpio siguiendo solo su README.
+- [ ] Cada proyecto de `Proyectos/` incluye un README con problema y alcance, arquitectura, requisitos, ejecución, scripts de pruebas, resultados, decisiones, limitaciones y CI cuando aplique.
+- [ ] Verificar que cada proyecto se ejecuta desde un clon limpio del Learning Hub siguiendo solo su README.
 - [ ] Revisar que no se publiquen secretos ni datos personales.
 - [ ] Defender en una entrevista simulada las decisiones técnicas de cada proyecto.
-- [ ] Dan aprueba qué repositorios se hacen públicos.
+- [ ] Dan aprueba qué proyectos se presentan en el portafolio.
