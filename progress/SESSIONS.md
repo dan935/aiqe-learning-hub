@@ -44,3 +44,66 @@ Continuar la Etapa 0 preparando TypeScript de forma local dentro de un proyecto 
 ### Nota de ritmo
 
 Mantener sesiones de 20–30 minutos, avanzando poco a poco. Si un objetivo no se termina en una sesión, registrar el siguiente paso y retomarlo después, sin penalización.
+
+## Sesión 002 — TypeScript: preparación y compilación
+
+- **Fecha:** 2026-12-30
+- **Duración:** No registrada
+- **Etapa:** 0 — Preparación
+- **Estado:** Completada (la Etapa 0 sigue en progreso)
+- **Reporte técnico:** Ecleia. **Consolidación:** Tessia.
+
+### Objetivo
+
+Instalar TypeScript de forma local, configurar la compilación y entender cómo se transforma el código TypeScript en JavaScript.
+
+### Actividades completadas
+
+- Instalación local de TypeScript mediante npm.
+- Configuración inicial de `tsconfig.json`.
+- Comprensión de `rootDir` y `outDir`.
+- Creación de `src/index.ts`.
+- Compilación mediante `npx tsc`.
+- Ejecución del JavaScript generado mediante Node.js.
+- Comprensión de la eliminación de anotaciones de tipos (type erasure).
+- Experimentación con errores de asignación de tipos.
+- Validación del comportamiento de `noEmitOnError`.
+- Confirmación de que los archivos generados anteriormente pueden permanecer cuando una compilación falla.
+
+### Evidencias observadas
+
+- TypeScript reportó `TS2322` al asignar un `number` a un `string`.
+- Sin `noEmitOnError`, se generó JavaScript pese al error.
+- Con `noEmitOnError: true`, se conservó el archivo anterior y no se generó una nueva salida.
+- Se restauró el código válido, y la compilación y la ejecución finalizaron correctamente.
+
+### Conceptos aprendidos
+
+- Los tipos de TypeScript solo existen en compilación; el JavaScript generado no los conserva.
+- Un error de tipos no impide por sí solo generar JavaScript, salvo que se active `noEmitOnError`.
+- Una carpeta de salida puede contener archivos de una compilación anterior, así que conviene no asumir que reflejan el código actual.
+
+### Avance frente a la Etapa 0
+
+Comparación con la propuesta de criterios de salida, todavía pendiente de aprobación de Dan:
+
+| Criterio propuesto | Estado |
+|---|---|
+| Proyecto pequeño con TypeScript instalado localmente | En progreso |
+| Explicar `package.json`, `package-lock.json`, `tsconfig.json` y `node_modules` | Parcial: `tsconfig.json` trabajado |
+| Compilar y ejecutar con scripts de npm | Parcial: compilado con `npx tsc` y ejecutado con Node.js; faltan scripts de npm |
+| Módulos, tipos básicos y manejo de errores | Parcial: tipos básicos y errores de tipos |
+| Prueba positiva y negativa con Vitest | Pendiente |
+| Git, `.gitignore` y README breve | Pendiente |
+
+### Pendientes
+
+- Revisar `git status`.
+- Verificar que los archivos fuente y de configuración estén contemplados en Git.
+- Todavía no se ha hecho ningún commit.
+
+### Próximo paso
+
+Revisar `git status`, preparar `.gitignore` y hacer el primer commit del proyecto de práctica. Después, añadir scripts de npm para compilar y ejecutar.
+
+La Etapa 0 no se marca como completada hasta validar sus criterios de salida.
